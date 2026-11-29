@@ -1,0 +1,13 @@
+{
+  "enabledPlugins": {
+    "vox-animation@vox-animation-marketplace": true
+  },
+  "extraKnownMarketplaces": {
+    "vox-animation-marketplace": {
+      "source": {
+        "source": "directory",
+        "path": "./"
+      }
+    }
+  }
+}

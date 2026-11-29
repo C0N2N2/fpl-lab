@@ -1,0 +1,15 @@
+{
+  "name": "vox-animation-marketplace",
+  "description": "Claude Code plugins for making narrated explainer videos.",
+  "owner": {
+    "name": "vox-animation"
+  },
+  "plugins": [
+    {
+      "name": "vox-animation",
+      "source": "./plugins/vox-animation",
+      "description": "Guided studio for narrated motion-graphics explainer videos: script, generator prompts, free voiceover, final cut.",
+      "version": "1.0.0"
+    }
+  ]
+}
