@@ -1,0 +1,6 @@
+{
+  "name": "vox-animation",
+  "version": "1.0.0",
+  "description": "Guided studio that turns one idea into a finished ~60s narrated motion-graphics explainer video: researched script, a style-key image prompt, one video prompt per 10s scene for any generator, free local voiceover (edge-tts) and a final MP4 cut with ffmpeg.",
+  "keywords": ["video", "explainer", "motion-graphics", "voiceover", "ffmpeg", "edge-tts"]
+}
